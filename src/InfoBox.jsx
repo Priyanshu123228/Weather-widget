@@ -4,20 +4,11 @@ import CardMedia from '@mui/material/CardMedia';
 import Typography from '@mui/material/Typography';
 import "./InfoBox.css";
 
-export default function InfoBox() {
+export default function InfoBox({info}) {
     const IMG_URL="https://i0.wp.com/www.ecomena.org/wp-content/uploads/2015/04/Sandstorm_MiddleEast.jpg"
-    let info = {
-        city:"Delhi",
-        feelslike: 24.84,
-        temp: 25.05,
-        tempMin: 25.05,
-        tempMax: 25.05,
-        humidity: 47,
-        weather: "haze",
-    };
+  
     return (
         <div className="InfoBox">
-            <h3>Weather Information-{info.weather}</h3>
             <div className='cardContainer'>
             <Card sx={{ maxWidth: 345 }}>
                 <CardMedia
