@@ -1,12 +1,10 @@
 import Button from "@mui/material/Button";
+import SearchBox from "./SearchBox";
 
 export default function App() {
   return (
     <>
-      <h3>Material Ui Demo</h3>
-      <Button variant="contained">
-        Save
-      </Button>
+     <SearchBox/>
     </>
   );
 }
